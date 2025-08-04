@@ -1,0 +1,28 @@
+{
+  "fruits": [
+    {
+      "id": "1",
+      "name": "Apple",
+      "quantity": 250,
+      "price": 100
+    },
+    {
+      "id": "2",
+      "name": "Orange",
+      "quantity": 50,
+      "price": 200
+    },
+    {
+      "id": "3",
+      "name": "Mango",
+      "quantity": 25,
+      "price": 45
+    },
+    {
+      "id": "872c",
+      "name": "PineApple",
+      "quantity": "50",
+      "price": "125"
+    }
+  ]
+}
